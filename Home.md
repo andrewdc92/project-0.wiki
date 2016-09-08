@@ -24,7 +24,7 @@ youLose(BRAM_START_X, BRAM_START_Y);
 
 Total: 8.5
 
-**Technical Requirements**
+### **Technical Requirements**
 
 - [x] Render a game in the browser 
 - [X] Include logic for winning & visually display which player won
@@ -36,6 +36,6 @@ Total: 8.5
 - [ ] Demonstrate attention to code quality with "clean" (well-indented, appropriately commented, organized) code.
 **Feedback:** I only mark this as a growth area because of the comments above in the "code quality section."
 
-**Commentary**
+### **Commentary**
 
 Overall, a good version of this project. I think that a solid refactor might be a good idea if you'd like for this to be a portfolio project. Polish up the contents of the files so that there isn't extraneous commented out code, clean up the indentation, and make sure to be as DRY (don't repeat yourself) as possible. It'd also be good to figure out some of the details: make the directions on the page a bit clearer, include collision detection so that enemies cause you to "lose", and figure out the role that the timer has in the game. 
