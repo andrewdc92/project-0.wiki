@@ -37,4 +37,5 @@ Total: 8.5
 **Feedback:** I only mark this as a growth area because of the comments above in the "code quality section."
 
 **Commentary**
+
 Overall, a good version of this project. I think that a solid refactor might be a good idea if you'd like for this to be a portfolio project. Polish up the contents of the files so that there isn't extraneous commented out code, clean up the indentation, and make sure to be as DRY (don't repeat yourself) as possible. It'd also be good to figure out some of the details: make the directions on the page a bit clearer, include collision detection so that enemies cause you to "lose", and figure out the role that the timer has in the game. 
